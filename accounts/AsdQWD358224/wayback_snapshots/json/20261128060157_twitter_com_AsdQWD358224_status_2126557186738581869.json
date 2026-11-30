@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126134326559444992"
+      ],
+      "media_source_tweet_id": [
+        "2126134343475335179"
+      ]
+    },
+    "author_id": "1680247071608303616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126557186738581869",
+    "created_at": "2026-11-28T06:01:57.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T07:01:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126557186738581869"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1652442345936240640",
+          "start": 3,
+          "username": "shaurizard"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pl3WEl6kup",
+          "end": 39,
+          "expanded_url": "https://x.com/shaurizard/status/2126134343475335179/video/1",
+          "media_key": "13_2126134326559444992",
+          "start": 16,
+          "url": "https://t.co/pl3WEl6kup"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126557186738581869",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2126134326559444992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 125
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126134343475335179",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shaurizard: https://t.co/pl3WEl6kup"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13346,
+        "height": 720,
+        "media_key": "13_2126134326559444992",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126134326559444992/img/qq_RtOcljj3PiEEn.jpg",
+        "public_metrics": {
+          "view_count": 86622
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126134326559444992/vid/avc1/480x270/x7gj8lYCJrWpl2xB.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126134326559444992/vid/avc1/640x360/cMSIHcKl38mB9nBl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126134326559444992/vid/avc1/1280x720/wiIBPqWfiOyQbYFg.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126134326559444992/pl/RheZxx9XAvw_J5GT.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126134326559444992"
+          ],
+          "media_source_tweet_id": [
+            "2126134343475335179"
+          ]
+        },
+        "author_id": "1680247071608303616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126557186738581869",
+        "created_at": "2026-11-28T06:01:57.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T07:01:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126557186738581869"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1652442345936240640",
+              "start": 3,
+              "username": "shaurizard"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pl3WEl6kup",
+              "end": 39,
+              "expanded_url": "https://x.com/shaurizard/status/2126134343475335179/video/1",
+              "media_key": "13_2126134326559444992",
+              "start": 16,
+              "url": "https://t.co/pl3WEl6kup"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126557186738581869",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2126134326559444992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 125
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126134343475335179",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shaurizard: https://t.co/pl3WEl6kup"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126134326559444992"
+          ]
+        },
+        "author_id": "1652442345936240640",
+        "conversation_id": "2126134343475335179",
+        "created_at": "2026-11-27T02:01:43.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:01:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126134343475335179"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pl3WEl6kup",
+              "end": 23,
+              "expanded_url": "https://x.com/shaurizard/status/2126134343475335179/video/1",
+              "media_key": "13_2126134326559444992",
+              "start": 0,
+              "url": "https://t.co/pl3WEl6kup"
+            },
+            {
+              "display_url": "x.com/shaurizard/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/shaurizard/status/2126102953274843143",
+              "start": 24,
+              "url": "https://t.co/YPv6hh3F5u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126134343475335179",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2126134326559444992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 908,
+          "impression_count": 132687,
+          "like_count": 3419,
+          "quote_count": 12,
+          "reply_count": 14,
+          "retweet_count": 125
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126102953274843143",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/pl3WEl6kup https://t.co/YPv6hh3F5u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T16:05:09.000Z",
+        "description": "鲜虾鱼板面一生推\n/中立反战反仇恨/蛋挞单推/❤️    \n   @calsys456 /@xiao_wen0510   /@Nahida_miao/@fe_ions/@happyhejsday /@wanan071020/ @rosmarinou\n/秋分在线中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 33,
+                "username": "calsys456"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "xiao_wen0510"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "Nahida_miao"
+              },
+              {
+                "end": 83,
+                "start": 75,
+                "username": "fe_ions"
+              },
+              {
+                "end": 97,
+                "start": 84,
+                "username": "happyhejsday"
+              },
+              {
+                "end": 111,
+                "start": 99,
+                "username": "wanan071020"
+              },
+              {
+                "end": 124,
+                "start": 113,
+                "username": "rosmarinou"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "minecraft.com",
+                "end": 23,
+                "expanded_url": "http://minecraft.com",
+                "start": 0,
+                "url": "https://t.co/3Lyg5STuRH"
+              }
+            ]
+          }
+        },
+        "id": "1680247071608303616",
+        "is_identity_verified": false,
+        "location": "银河系 太阳系 地月系 中国空间站 距你1234KM",
+        "most_recent_tweet_id": "2126557186738581869",
+        "name": "秋分与猫🍔 鲜虾🦐鱼板🍥面🍜",
+        "pinned_tweet_id": "2073048271032053803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680247071608303616/1734985434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039448991516278784/Y9ga9C97_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2498,
+          "following_count": 2920,
+          "like_count": 103184,
+          "listed_count": 13,
+          "media_count": 2378,
+          "tweet_count": 18757
+        },
+        "url": "https://t.co/3Lyg5STuRH",
+        "username": "AsdQWD358224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-29T22:39:00.000Z",
+        "description": "ml, prev hft",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nyoom.engineering",
+                "end": 23,
+                "expanded_url": "http://nyoom.engineering",
+                "start": 0,
+                "url": "https://t.co/s4RG9DnnUG"
+              }
+            ]
+          }
+        },
+        "id": "1652442345936240640",
+        "is_identity_verified": false,
+        "location": "nyc",
+        "most_recent_tweet_id": "2126552957252755939",
+        "name": "shaur",
+        "pinned_tweet_id": "1977961133387726889",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1652442345936240640/1770097884",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1652442645942214657/ca5jYRq2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1706,
+          "following_count": 539,
+          "like_count": 81101,
+          "listed_count": 10,
+          "media_count": 2954,
+          "tweet_count": 17622
+        },
+        "url": "https://t.co/s4RG9DnnUG",
+        "username": "shaurizard",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

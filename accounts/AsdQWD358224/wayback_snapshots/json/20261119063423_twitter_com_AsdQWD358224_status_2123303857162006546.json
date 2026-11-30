@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1680247071608303616",
+    "conversation_id": "2123302274646876393",
+    "created_at": "2026-11-19T06:34:23.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T07:34:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123303857162006546"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1577485263978143746",
+          "start": 0,
+          "username": "luplan1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123303857162006546",
+    "in_reply_to_user_id": "1577485263978143746",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123302274646876393",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@luplan1 妈妈"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123302257961975808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd8J2SbwAAV487.jpg",
+        "width": 1157
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123302257966055425",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd8J2TaAAEEcFZ.jpg",
+        "width": 1161
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1680247071608303616",
+        "conversation_id": "2123302274646876393",
+        "created_at": "2026-11-19T06:34:23.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T07:34:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123303857162006546"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1577485263978143746",
+              "start": 0,
+              "username": "luplan1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123303857162006546",
+        "in_reply_to_user_id": "1577485263978143746",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123302274646876393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luplan1 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123302257961975808",
+            "3_2123302257966055425"
+          ]
+        },
+        "author_id": "1577485263978143746",
+        "conversation_id": "2123302274646876393",
+        "created_at": "2026-11-19T06:28:05.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T07:28:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123302274646876393"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JfE1VXHsHq",
+              "end": 51,
+              "expanded_url": "https://x.com/luplan1/status/2123302274646876393/photo/1",
+              "media_key": "3_2123302257961975808",
+              "start": 28,
+              "url": "https://t.co/JfE1VXHsHq"
+            },
+            {
+              "display_url": "pic.x.com/JfE1VXHsHq",
+              "end": 51,
+              "expanded_url": "https://x.com/luplan1/status/2123302274646876393/photo/2",
+              "media_key": "3_2123302257966055425",
+              "start": 28,
+              "url": "https://t.co/JfE1VXHsHq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123302274646876393",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123302257961975808"
+          },
+          {
+            "media_key": "3_2123302257966055425"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谁现实里不想奶奶的叫我一声妈妈 来我怀里做我的儿子呢😡 https://t.co/JfE1VXHsHq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T16:05:09.000Z",
+        "description": "鲜虾鱼板面一生推\n/中立反战反仇恨/蛋挞单推/❤️    \n   @calsys456 /@xiao_wen0510   /@Nahida_miao/@fe_ions/@happyhejsday /@wanan071020/ @rosmarinou\n/秋分在线中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 33,
+                "username": "calsys456"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "xiao_wen0510"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "Nahida_miao"
+              },
+              {
+                "end": 83,
+                "start": 75,
+                "username": "fe_ions"
+              },
+              {
+                "end": 97,
+                "start": 84,
+                "username": "happyhejsday"
+              },
+              {
+                "end": 111,
+                "start": 99,
+                "username": "wanan071020"
+              },
+              {
+                "end": 124,
+                "start": 113,
+                "username": "rosmarinou"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "minecraft.com",
+                "end": 23,
+                "expanded_url": "http://minecraft.com",
+                "start": 0,
+                "url": "https://t.co/3Lyg5STuRH"
+              }
+            ]
+          }
+        },
+        "id": "1680247071608303616",
+        "is_identity_verified": false,
+        "location": "银河系 太阳系 地月系 中国空间站 距你1234KM",
+        "most_recent_tweet_id": "2123303857162006546",
+        "name": "秋分与猫🍔 鲜虾🦐鱼板🍥面🍜",
+        "pinned_tweet_id": "2073048271032053803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680247071608303616/1734985434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039448991516278784/Y9ga9C97_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2502,
+          "following_count": 2929,
+          "like_count": 103130,
+          "listed_count": 13,
+          "media_count": 2377,
+          "tweet_count": 18712
+        },
+        "url": "https://t.co/3Lyg5STuRH",
+        "username": "AsdQWD358224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-05T02:26:16.000Z",
+        "description": "男的 4i 喜欢cosplay 热爱二次元 不接推广",
+        "id": "1577485263978143746",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123302274646876393",
+        "name": "雪亚亚",
+        "pinned_tweet_id": "1850934875580493982",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1577485263978143746/1721049350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111805526803984384/-IG8usZr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57059,
+          "following_count": 392,
+          "like_count": 144,
+          "listed_count": 128,
+          "media_count": 94,
+          "tweet_count": 105
+        },
+        "url": "",
+        "username": "luplan1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

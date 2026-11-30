@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1680247071608303616",
+    "conversation_id": "2117945710733914608",
+    "created_at": "2026-11-04T11:43:01.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T12:43:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117945710733914608"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "594682448",
+          "start": 3,
+          "username": "NBoydGibbins"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117945710733914608",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 143
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117462193461473477",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NBoydGibbins: If a healthy person felt how I feel for one hour they would think \"you couldn't possibly live like that\""
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1680247071608303616",
+        "conversation_id": "2117945710733914608",
+        "created_at": "2026-11-04T11:43:01.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:43:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117945710733914608"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "594682448",
+              "start": 3,
+              "username": "NBoydGibbins"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117945710733914608",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 143
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117462193461473477",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NBoydGibbins: If a healthy person felt how I feel for one hour they would think \"you couldn't possibly live like that\""
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "594682448",
+        "conversation_id": "2117462193461473477",
+        "created_at": "2026-11-03T03:41:42.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T04:41:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117462193461473477"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117462193461473477",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 53,
+          "impression_count": 166090,
+          "like_count": 1185,
+          "quote_count": 30,
+          "reply_count": 19,
+          "retweet_count": 143
+        },
+        "reply_settings": "everyone",
+        "text": "If a healthy person felt how I feel for one hour they would think \"you couldn't possibly live like that\""
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T16:05:09.000Z",
+        "description": "鲜虾鱼板面一生推\n/中立反战反仇恨/蛋挞单推/❤️    \n   @calsys456 /@xiao_wen0510   /@Nahida_miao/@fe_ions/@happyhejsday /@wanan071020/ @rosmarinou\n/秋分在线中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 33,
+                "username": "calsys456"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "xiao_wen0510"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "Nahida_miao"
+              },
+              {
+                "end": 83,
+                "start": 75,
+                "username": "fe_ions"
+              },
+              {
+                "end": 97,
+                "start": 84,
+                "username": "happyhejsday"
+              },
+              {
+                "end": 111,
+                "start": 99,
+                "username": "wanan071020"
+              },
+              {
+                "end": 124,
+                "start": 113,
+                "username": "rosmarinou"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "minecraft.com",
+                "end": 23,
+                "expanded_url": "http://minecraft.com",
+                "start": 0,
+                "url": "https://t.co/3Lyg5STuRH"
+              }
+            ]
+          }
+        },
+        "id": "1680247071608303616",
+        "is_identity_verified": false,
+        "location": "银河系 太阳系 地月系 中国空间站 距你1234KM",
+        "most_recent_tweet_id": "2117945710733914608",
+        "name": "秋分与猫🍔 鲜虾🦐鱼板🍥面🍜",
+        "pinned_tweet_id": "2073048271032053803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680247071608303616/1734985434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039448991516278784/Y9ga9C97_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2507,
+          "following_count": 2937,
+          "like_count": 102942,
+          "listed_count": 13,
+          "media_count": 2373,
+          "tweet_count": 18653
+        },
+        "url": "https://t.co/3Lyg5STuRH",
+        "username": "AsdQWD358224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-05-30T15:37:00.000Z",
+        "description": "Co-Founder & CEO @amaticahealth, building a multi-omic dataset for chronic disease precision medicine. UCL | Kyoto Univ.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 17,
+                "username": "amaticahealth"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "amaticahealth.com",
+                "end": 23,
+                "expanded_url": "http://amaticahealth.com",
+                "start": 0,
+                "url": "https://t.co/fSmTpy4LOf"
+              }
+            ]
+          }
+        },
+        "id": "594682448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117462193461473477",
+        "name": "Nicholas Boyd-Gibbins, MEng, PhD",
+        "pinned_tweet_id": "1923738852469915874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/594682448/1714157187",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032950470226939905/_lyrkgO4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3068,
+          "following_count": 675,
+          "like_count": 9642,
+          "listed_count": 43,
+          "media_count": 179,
+          "tweet_count": 1771
+        },
+        "url": "https://t.co/fSmTpy4LOf",
+        "username": "NBoydGibbins",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

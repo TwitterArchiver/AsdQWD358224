@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112356679232978944"
+      ],
+      "media_source_tweet_id": [
+        "2112371474841719121"
+      ]
+    },
+    "author_id": "1680247071608303616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112545512025129314",
+    "created_at": "2026-10-20T14:04:33.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T15:04:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112545512025129314"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2095435980568444929",
+          "start": 3,
+          "username": "jf9ehf8yehf"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/iw8sbn7BxZ",
+          "end": 55,
+          "expanded_url": "https://x.com/jf9ehf8yehf/status/2112371474841719121/video/1",
+          "media_key": "13_2112356679232978944",
+          "start": 32,
+          "url": "https://t.co/iw8sbn7BxZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112545512025129314",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2112356679232978944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112371474841719121",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jf9ehf8yehf: 粛聖!! 肥魚神レクイエム☆ https://t.co/iw8sbn7BxZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13666,
+        "height": 768,
+        "media_key": "13_2112356679232978944",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112356679232978944/img/cWf70AiF-8u9QZFB.jpg",
+        "public_metrics": {
+          "view_count": 3784
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112356679232978944/vid/avc1/1260x720/uwRbABE3xcf0CR53.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112356679232978944/vid/avc1/472x270/jD6XLlfIXl4rEruz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112356679232978944/pl/SNILFUF78jhlYICv.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112356679232978944/vid/avc1/1344x768/ZBkcBYvgPJfFS37-.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112356679232978944/vid/avc1/630x360/auzRJAhohlD-60Jx.mp4"
+          }
+        ],
+        "width": 1344
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112356679232978944"
+          ],
+          "media_source_tweet_id": [
+            "2112371474841719121"
+          ]
+        },
+        "author_id": "1680247071608303616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112545512025129314",
+        "created_at": "2026-10-20T14:04:33.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T15:04:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112545512025129314"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2095435980568444929",
+              "start": 3,
+              "username": "jf9ehf8yehf"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/iw8sbn7BxZ",
+              "end": 55,
+              "expanded_url": "https://x.com/jf9ehf8yehf/status/2112371474841719121/video/1",
+              "media_key": "13_2112356679232978944",
+              "start": 32,
+              "url": "https://t.co/iw8sbn7BxZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112545512025129314",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2112356679232978944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112371474841719121",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jf9ehf8yehf: 粛聖!! 肥魚神レクイエム☆ https://t.co/iw8sbn7BxZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112356679232978944"
+          ]
+        },
+        "author_id": "2095435980568444929",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112371474841719121",
+        "created_at": "2026-10-20T02:33:00.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T03:33:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112371474841719121"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iw8sbn7BxZ",
+              "end": 38,
+              "expanded_url": "https://x.com/jf9ehf8yehf/status/2112371474841719121/video/1",
+              "media_key": "13_2112356679232978944",
+              "start": 15,
+              "url": "https://t.co/iw8sbn7BxZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112371474841719121",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2112356679232978944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 6828,
+          "like_count": 300,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "粛聖!! 肥魚神レクイエム☆ https://t.co/iw8sbn7BxZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T16:05:09.000Z",
+        "description": "鲜虾鱼板面一生推\n/中立反战反仇恨/蛋挞单推/❤️    \n   @calsys456 /@xiao_wen0510   /@Nahida_miao/@fe_ions/@happyhejsday /@wanan071020/ @rosmarinou\n/秋分在线中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 33,
+                "username": "calsys456"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "xiao_wen0510"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "Nahida_miao"
+              },
+              {
+                "end": 83,
+                "start": 75,
+                "username": "fe_ions"
+              },
+              {
+                "end": 97,
+                "start": 84,
+                "username": "happyhejsday"
+              },
+              {
+                "end": 111,
+                "start": 99,
+                "username": "wanan071020"
+              },
+              {
+                "end": 124,
+                "start": 113,
+                "username": "rosmarinou"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "minecraft.com",
+                "end": 23,
+                "expanded_url": "http://minecraft.com",
+                "start": 0,
+                "url": "https://t.co/3Lyg5STuRH"
+              }
+            ]
+          }
+        },
+        "id": "1680247071608303616",
+        "is_identity_verified": false,
+        "location": "银河系 太阳系 地月系 中国空间站 距你1234KM",
+        "most_recent_tweet_id": "2112545512025129314",
+        "name": "秋分与猫🍔 鲜虾🦐鱼板🍥面🍜",
+        "pinned_tweet_id": "2073048271032053803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680247071608303616/1734985434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039448991516278784/Y9ga9C97_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2514,
+          "following_count": 2945,
+          "like_count": 102838,
+          "listed_count": 13,
+          "media_count": 2369,
+          "tweet_count": 18627
+        },
+        "url": "https://t.co/3Lyg5STuRH",
+        "username": "AsdQWD358224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-03T08:58:39.000Z",
+        "description": "",
+        "id": "2095435980568444929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112544899828715930",
+        "name": "jf9ehf8yehf",
+        "pinned_tweet_id": "2112067723224084745",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106389545134768128/dszbz_Ct_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1160,
+          "following_count": 865,
+          "like_count": 4487,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 2821
+        },
+        "url": "",
+        "username": "jf9ehf8yehf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122986156732166144",
+        "3_2122986181721759744"
+      ],
+      "media_source_tweet_id": [
+        "2122986197081379093",
+        "2122986197081379093"
+      ]
+    },
+    "author_id": "1680247071608303616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123323048166354989",
+    "created_at": "2026-11-19T07:50:38.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T08:50:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123323048166354989"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1868701291830206464",
+          "start": 3,
+          "username": "A_Asystem"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vXbJef0Tfk",
+          "end": 79,
+          "expanded_url": "https://x.com/A_Asystem/status/2122986197081379093/photo/1",
+          "media_key": "3_2122986156732166144",
+          "start": 56,
+          "url": "https://t.co/vXbJef0Tfk"
+        },
+        {
+          "display_url": "pic.x.com/vXbJef0Tfk",
+          "end": 79,
+          "expanded_url": "https://x.com/A_Asystem/status/2122986197081379093/photo/2",
+          "media_key": "3_2122986181721759744",
+          "start": 56,
+          "url": "https://t.co/vXbJef0Tfk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123323048166354989",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122986156732166144"
+      },
+      {
+        "media_key": "3_2122986181721759744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122986197081379093",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @A_Asystem: 请注意李保兴仍在诈骗，这是他的QQ号810522472以及诈骗使用的支付宝二维码 https://t.co/vXbJef0Tfk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3615,
+        "media_key": "3_2122986156732166144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZcqVcXsAA8riu.jpg",
+        "width": 1862
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2122986181721759744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZcryiWoAA4Tzz.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122986156732166144",
+            "3_2122986181721759744"
+          ],
+          "media_source_tweet_id": [
+            "2122986197081379093",
+            "2122986197081379093"
+          ]
+        },
+        "author_id": "1680247071608303616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123323048166354989",
+        "created_at": "2026-11-19T07:50:38.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T08:50:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123323048166354989"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1868701291830206464",
+              "start": 3,
+              "username": "A_Asystem"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vXbJef0Tfk",
+              "end": 79,
+              "expanded_url": "https://x.com/A_Asystem/status/2122986197081379093/photo/1",
+              "media_key": "3_2122986156732166144",
+              "start": 56,
+              "url": "https://t.co/vXbJef0Tfk"
+            },
+            {
+              "display_url": "pic.x.com/vXbJef0Tfk",
+              "end": 79,
+              "expanded_url": "https://x.com/A_Asystem/status/2122986197081379093/photo/2",
+              "media_key": "3_2122986181721759744",
+              "start": 56,
+              "url": "https://t.co/vXbJef0Tfk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123323048166354989",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122986156732166144"
+          },
+          {
+            "media_key": "3_2122986181721759744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122986197081379093",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @A_Asystem: 请注意李保兴仍在诈骗，这是他的QQ号810522472以及诈骗使用的支付宝二维码 https://t.co/vXbJef0Tfk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122986156732166144",
+            "3_2122986181721759744"
+          ]
+        },
+        "author_id": "1868701291830206464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122986197081379093",
+        "created_at": "2026-11-18T09:32:07.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:32:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122986197081379093"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vXbJef0Tfk",
+              "end": 64,
+              "expanded_url": "https://x.com/A_Asystem/status/2122986197081379093/photo/1",
+              "media_key": "3_2122986156732166144",
+              "start": 41,
+              "url": "https://t.co/vXbJef0Tfk"
+            },
+            {
+              "display_url": "pic.x.com/vXbJef0Tfk",
+              "end": 64,
+              "expanded_url": "https://x.com/A_Asystem/status/2122986197081379093/photo/2",
+              "media_key": "3_2122986181721759744",
+              "start": 41,
+              "url": "https://t.co/vXbJef0Tfk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122986197081379093",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122986156732166144"
+          },
+          {
+            "media_key": "3_2122986181721759744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1859,
+          "like_count": 49,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "请注意李保兴仍在诈骗，这是他的QQ号810522472以及诈骗使用的支付宝二维码 https://t.co/vXbJef0Tfk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T16:05:09.000Z",
+        "description": "鲜虾鱼板面一生推\n/中立反战反仇恨/蛋挞单推/❤️    \n   @calsys456 /@xiao_wen0510   /@Nahida_miao/@fe_ions/@happyhejsday /@wanan071020/ @rosmarinou\n/秋分在线中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 33,
+                "username": "calsys456"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "xiao_wen0510"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "Nahida_miao"
+              },
+              {
+                "end": 83,
+                "start": 75,
+                "username": "fe_ions"
+              },
+              {
+                "end": 97,
+                "start": 84,
+                "username": "happyhejsday"
+              },
+              {
+                "end": 111,
+                "start": 99,
+                "username": "wanan071020"
+              },
+              {
+                "end": 124,
+                "start": 113,
+                "username": "rosmarinou"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "minecraft.com",
+                "end": 23,
+                "expanded_url": "http://minecraft.com",
+                "start": 0,
+                "url": "https://t.co/3Lyg5STuRH"
+              }
+            ]
+          }
+        },
+        "id": "1680247071608303616",
+        "is_identity_verified": false,
+        "location": "银河系 太阳系 地月系 中国空间站 距你1234KM",
+        "most_recent_tweet_id": "2123323048166354989",
+        "name": "秋分与猫🍔 鲜虾🦐鱼板🍥面🍜",
+        "pinned_tweet_id": "2073048271032053803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680247071608303616/1734985434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039448991516278784/Y9ga9C97_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2502,
+          "following_count": 2929,
+          "like_count": 103156,
+          "listed_count": 13,
+          "media_count": 2378,
+          "tweet_count": 18729
+        },
+        "url": "https://t.co/3Lyg5STuRH",
+        "username": "AsdQWD358224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-16T16:54:52.000Z",
+        "description": "这里还是一只喜欢打牌的含糖🍥小熊🧸\n主要发推记录日常或当做树洞/\n危机干预志愿者 恩师@calsys456/\n喜欢各类ccg，tcg卡牌\n炉石 影之诗 ptcg(美版环境) lor 万智牌(untap上玩edh) \n及一些小众卡牌游戏均有涉猎\n(不会三国杀和游戏王qwq)/\n卡牌游戏及steam加好友或互fo请私信哦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 43,
+                "username": "calsys456"
+              }
+            ]
+          }
+        },
+        "id": "1868701291830206464",
+        "is_identity_verified": false,
+        "location": "1m",
+        "most_recent_tweet_id": "2123310612306419866",
+        "name": "Aurora&Andromeda🧸🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2054557711656964530",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1868701291830206464/1734368496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1868702280343801856/VCqgJsef_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 890,
+          "following_count": 670,
+          "like_count": 12218,
+          "listed_count": 7,
+          "media_count": 138,
+          "tweet_count": 6867
+        },
+        "url": "",
+        "username": "A_Asystem",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

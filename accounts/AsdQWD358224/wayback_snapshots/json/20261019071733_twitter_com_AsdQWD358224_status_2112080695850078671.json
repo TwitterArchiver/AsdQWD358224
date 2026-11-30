@@ -1,0 +1,463 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111968611204222976",
+        "3_2111968620465225728",
+        "3_2111968630955278336"
+      ],
+      "media_source_tweet_id": [
+        "2111968640132374749",
+        "2111968640132374749",
+        "2111968640132374749"
+      ]
+    },
+    "author_id": "1680247071608303616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112080695850078671",
+    "created_at": "2026-10-19T07:17:33.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T08:17:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112080695850078671"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1644914881668448265",
+          "start": 3,
+          "username": "xiaoyaodez51072"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OKBYJlgvJG",
+          "end": 50,
+          "expanded_url": "https://x.com/xiaoyaodez51072/status/2111968640132374749/photo/1",
+          "media_key": "3_2111968611204222976",
+          "start": 27,
+          "url": "https://t.co/OKBYJlgvJG"
+        },
+        {
+          "display_url": "pic.x.com/OKBYJlgvJG",
+          "end": 50,
+          "expanded_url": "https://x.com/xiaoyaodez51072/status/2111968640132374749/photo/1",
+          "media_key": "3_2111968620465225728",
+          "start": 27,
+          "url": "https://t.co/OKBYJlgvJG"
+        },
+        {
+          "display_url": "pic.x.com/OKBYJlgvJG",
+          "end": 50,
+          "expanded_url": "https://x.com/xiaoyaodez51072/status/2111968640132374749/photo/1",
+          "media_key": "3_2111968630955278336",
+          "start": 27,
+          "url": "https://t.co/OKBYJlgvJG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112080695850078671",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111968611204222976"
+      },
+      {
+        "media_key": "3_2111968620465225728"
+      },
+      {
+        "media_key": "3_2111968630955278336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 73
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111968640132374749",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaoyaodez51072: 那妈妈呢？ https://t.co/OKBYJlgvJG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1448,
+        "media_key": "3_2111968611204222976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU84Qx-aUAAMbSC.jpg",
+        "width": 1086
+      },
+      {
+        "height": 3084,
+        "media_key": "3_2111968620465225728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU84RUeaAAAVKfa.jpg",
+        "width": 1430
+      },
+      {
+        "height": 3085,
+        "media_key": "3_2111968630955278336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU84R7jbgAAjAoe.jpg",
+        "width": 1417
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111968611204222976",
+            "3_2111968620465225728",
+            "3_2111968630955278336"
+          ],
+          "media_source_tweet_id": [
+            "2111968640132374749",
+            "2111968640132374749",
+            "2111968640132374749"
+          ]
+        },
+        "author_id": "1680247071608303616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112080695850078671",
+        "created_at": "2026-10-19T07:17:33.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:17:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112080695850078671"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1644914881668448265",
+              "start": 3,
+              "username": "xiaoyaodez51072"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OKBYJlgvJG",
+              "end": 50,
+              "expanded_url": "https://x.com/xiaoyaodez51072/status/2111968640132374749/photo/1",
+              "media_key": "3_2111968611204222976",
+              "start": 27,
+              "url": "https://t.co/OKBYJlgvJG"
+            },
+            {
+              "display_url": "pic.x.com/OKBYJlgvJG",
+              "end": 50,
+              "expanded_url": "https://x.com/xiaoyaodez51072/status/2111968640132374749/photo/1",
+              "media_key": "3_2111968620465225728",
+              "start": 27,
+              "url": "https://t.co/OKBYJlgvJG"
+            },
+            {
+              "display_url": "pic.x.com/OKBYJlgvJG",
+              "end": 50,
+              "expanded_url": "https://x.com/xiaoyaodez51072/status/2111968640132374749/photo/1",
+              "media_key": "3_2111968630955278336",
+              "start": 27,
+              "url": "https://t.co/OKBYJlgvJG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112080695850078671",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111968611204222976"
+          },
+          {
+            "media_key": "3_2111968620465225728"
+          },
+          {
+            "media_key": "3_2111968630955278336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 73
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111968640132374749",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaoyaodez51072: 那妈妈呢？ https://t.co/OKBYJlgvJG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111968611204222976",
+            "3_2111968620465225728",
+            "3_2111968630955278336"
+          ]
+        },
+        "author_id": "1644914881668448265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111968640132374749",
+        "created_at": "2026-10-18T23:52:16.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T00:52:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111968640132374749"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OKBYJlgvJG",
+              "end": 29,
+              "expanded_url": "https://x.com/xiaoyaodez51072/status/2111968640132374749/photo/1",
+              "media_key": "3_2111968611204222976",
+              "start": 6,
+              "url": "https://t.co/OKBYJlgvJG"
+            },
+            {
+              "display_url": "pic.x.com/OKBYJlgvJG",
+              "end": 29,
+              "expanded_url": "https://x.com/xiaoyaodez51072/status/2111968640132374749/photo/1",
+              "media_key": "3_2111968620465225728",
+              "start": 6,
+              "url": "https://t.co/OKBYJlgvJG"
+            },
+            {
+              "display_url": "pic.x.com/OKBYJlgvJG",
+              "end": 29,
+              "expanded_url": "https://x.com/xiaoyaodez51072/status/2111968640132374749/photo/1",
+              "media_key": "3_2111968630955278336",
+              "start": 6,
+              "url": "https://t.co/OKBYJlgvJG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111968640132374749",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111968611204222976"
+          },
+          {
+            "media_key": "3_2111968620465225728"
+          },
+          {
+            "media_key": "3_2111968630955278336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 267,
+          "impression_count": 71550,
+          "like_count": 1035,
+          "quote_count": 10,
+          "reply_count": 37,
+          "retweet_count": 73
+        },
+        "reply_settings": "everyone",
+        "text": "那妈妈呢？ https://t.co/OKBYJlgvJG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T16:05:09.000Z",
+        "description": "鲜虾鱼板面一生推\n/中立反战反仇恨/蛋挞单推/❤️    \n   @calsys456 /@xiao_wen0510   /@Nahida_miao/@fe_ions/@happyhejsday /@wanan071020/ @rosmarinou\n/秋分在线中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 33,
+                "username": "calsys456"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "xiao_wen0510"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "Nahida_miao"
+              },
+              {
+                "end": 83,
+                "start": 75,
+                "username": "fe_ions"
+              },
+              {
+                "end": 97,
+                "start": 84,
+                "username": "happyhejsday"
+              },
+              {
+                "end": 111,
+                "start": 99,
+                "username": "wanan071020"
+              },
+              {
+                "end": 124,
+                "start": 113,
+                "username": "rosmarinou"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "minecraft.com",
+                "end": 23,
+                "expanded_url": "http://minecraft.com",
+                "start": 0,
+                "url": "https://t.co/3Lyg5STuRH"
+              }
+            ]
+          }
+        },
+        "id": "1680247071608303616",
+        "is_identity_verified": false,
+        "location": "银河系 太阳系 地月系 中国空间站 距你1234KM",
+        "most_recent_tweet_id": "2112080695850078671",
+        "name": "秋分与猫🍔 鲜虾🦐鱼板🍥面🍜",
+        "pinned_tweet_id": "2073048271032053803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680247071608303616/1734985434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039448991516278784/Y9ga9C97_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2516,
+          "following_count": 2945,
+          "like_count": 102771,
+          "listed_count": 13,
+          "media_count": 2369,
+          "tweet_count": 18615
+        },
+        "url": "https://t.co/3Lyg5STuRH",
+        "username": "AsdQWD358224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-09T04:07:51.000Z",
+        "description": "AI 辅助二创｜有趣作品分享\n记录自己的 AI 使用体验，也聊日常里留下来的好用东西。\n这里是秋水的兴趣小角落。",
+        "id": "1644914881668448265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112078872477151489",
+        "name": "天宮 秋水",
+        "pinned_tweet_id": "2108006278941618217",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1644914881668448265/1790658521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103021826406518784/SIsAC7i9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2456,
+          "following_count": 2167,
+          "like_count": 6771,
+          "listed_count": 0,
+          "media_count": 521,
+          "tweet_count": 5203
+        },
+        "url": "",
+        "username": "xiaoyaodez51072",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

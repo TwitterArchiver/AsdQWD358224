@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1680247071608303616",
+    "conversation_id": "2110906160416972992",
+    "created_at": "2026-10-17T19:45:33.000Z",
+    "display_text_range": [
+      14,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T20:45:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111544160331387277"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "599065130",
+          "start": 0,
+          "username": "ReutersChina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111544160331387277",
+    "in_reply_to_user_id": "599065130",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110906160416972992",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ReutersChina 说出他那荣耀的名字！说出国父先生那荣耀的名字！说出孙中山先生那荣耀的名字！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1680247071608303616",
+        "conversation_id": "2110906160416972992",
+        "created_at": "2026-10-17T19:45:33.000Z",
+        "display_text_range": [
+          14,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T20:45:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111544160331387277"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "599065130",
+              "start": 0,
+              "username": "ReutersChina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111544160331387277",
+        "in_reply_to_user_id": "599065130",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110906160416972992",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ReutersChina 说出他那荣耀的名字！说出国父先生那荣耀的名字！说出孙中山先生那荣耀的名字！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "599065130",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1555192269799428096",
+              "name": "China politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1555192841529200640",
+              "name": "China political issues"
+            }
+          },
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1292841451814965248",
+              "name": "China national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1451358585376575499",
+              "name": "NZ roadmap"
+            }
+          }
+        ],
+        "conversation_id": "2110906160416972992",
+        "created_at": "2026-10-16T01:30:22.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T02:30:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110906160416972992"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Taiwan's government has told its people to shun events in China next ‌month for the anniversary of the birth of a man officially lauded by both Taipei and Beijing for bringing an end to the last imperial dynasty, exposing another historical fault line.",
+              "display_url": "reuters.com/world/china/ta…",
+              "end": 275,
+              "expanded_url": "https://www.reuters.com/world/china/taiwan-tells-its-people-shun-chinese-anniversary-events-revolutionary-hero-2026-10-16/?taid=6ad17e2d55b4c5000100ed8f&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+              "images": [
+                {
+                  "height": 1005,
+                  "url": "https://pbs.twimg.com/news_img/2110906162329612288/TpAcntXi?format=jpg&name=orig",
+                  "width": 1920
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2110906162329612288/TpAcntXi?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 252,
+              "status": 200,
+              "title": "Taiwan tells its people to shun Chinese anniversary events for revolutionary hero",
+              "unwound_url": "https://www.reuters.com/world/china/taiwan-tells-its-people-shun-chinese-anniversary-events-revolutionary-hero-2026-10-16/?taid=6ad17e2d55b4c5000100ed8f&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+              "url": "https://t.co/1j3bShp8Uz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110906160416972992",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 105,
+          "impression_count": 274624,
+          "like_count": 183,
+          "quote_count": 76,
+          "reply_count": 106,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "Taiwan's government has told its people to shun events in China next month for the anniversary of the birth of a man officially lauded by both Taipei and Beijing for bringing an end to the last imperial dynasty, exposing another historical fault line. https://t.co/1j3bShp8Uz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-07-15T16:05:09.000Z",
+        "description": "鲜虾鱼板面一生推\n/中立反战反仇恨/蛋挞单推/❤️    \n   @calsys456 /@xiao_wen0510   /@Nahida_miao/@fe_ions/@happyhejsday /@wanan071020/ @rosmarinou\n/秋分在线中",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 33,
+                "username": "calsys456"
+              },
+              {
+                "end": 58,
+                "start": 45,
+                "username": "xiao_wen0510"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "Nahida_miao"
+              },
+              {
+                "end": 83,
+                "start": 75,
+                "username": "fe_ions"
+              },
+              {
+                "end": 97,
+                "start": 84,
+                "username": "happyhejsday"
+              },
+              {
+                "end": 111,
+                "start": 99,
+                "username": "wanan071020"
+              },
+              {
+                "end": 124,
+                "start": 113,
+                "username": "rosmarinou"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "minecraft.com",
+                "end": 23,
+                "expanded_url": "http://minecraft.com",
+                "start": 0,
+                "url": "https://t.co/3Lyg5STuRH"
+              }
+            ]
+          }
+        },
+        "id": "1680247071608303616",
+        "is_identity_verified": false,
+        "location": "银河系 太阳系 地月系 中国空间站 距你1234KM",
+        "most_recent_tweet_id": "2111544160331387277",
+        "name": "秋分与猫🍔 鲜虾🦐鱼板🍥面🍜",
+        "pinned_tweet_id": "2073048271032053803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680247071608303616/1734985434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039448991516278784/Y9ga9C97_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2518,
+          "following_count": 2947,
+          "like_count": 102722,
+          "listed_count": 13,
+          "media_count": 2365,
+          "tweet_count": 18598
+        },
+        "url": "https://t.co/3Lyg5STuRH",
+        "username": "AsdQWD358224",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-04T08:40:17.000Z",
+        "description": "Greater China news, insight, pictures and videos from Reuters.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "reuters.com/world/china/",
+                "end": 23,
+                "expanded_url": "https://www.reuters.com/world/china/",
+                "start": 0,
+                "url": "https://t.co/bHnoggr2uK"
+              }
+            ]
+          }
+        },
+        "id": "599065130",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111472483522019770",
+        "name": "Reuters China",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/599065130/1484632607",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1881507946821029888/v_AZBJw9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 757358,
+          "following_count": 195,
+          "like_count": 0,
+          "listed_count": 4669,
+          "media_count": 3145,
+          "tweet_count": 62535
+        },
+        "url": "https://t.co/bHnoggr2uK",
+        "username": "ReutersChina",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
